@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Browse pets | PawMatch</title>
+  <link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="logo" href="index.html" aria-label="PawMatch home">🐾 PawMatch</a>
+    <nav aria-label="Main navigation"><ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="pets.html" aria-current="page">Browse pets</a></li>
+      <li><a href="profile.html">My profile</a></li>
+      <li><a href="login.html">Sign in</a></li>
+    </ul></nav>
+  </header>
+  <main id="main">
+    <h1>Browse pets</h1>
+    <p class="note">Demo listings only. Open a pet to see its care needs and, if you're signed in as an adopter, your lifestyle match.</p>
+
+    <form class="filters" id="filter-form" aria-label="Filter pets">
+      <label for="f-species">Species <select id="f-species">
+        <option value="">All</option><option value="dog">Dogs</option><option value="cat">Cats</option><option value="rabbit">Rabbits</option>
+      </select></label>
+      <label for="f-size">Size <select id="f-size">
+        <option value="">All sizes</option><option value="small">Small</option><option value="medium">Medium</option><option value="large">Large</option>
+      </select></label>
+      <label for="f-activity">Activity <select id="f-activity">
+        <option value="">All levels</option><option value="low">Low</option><option value="medium">Medium</option><option value="high">High</option>
+      </select></label>
+      <label for="f-status">Status <select id="f-status">
+        <option value="available" selected>Available</option><option value="pending">Pending</option><option value="">Any status</option>
+      </select></label>
+    </form>
+
+    <p id="status" role="status" aria-live="polite" class="status">Loading pets…</p>
+    <ul class="card-grid" id="pet-list"></ul>
+  </main>
+  <footer class="site-footer"><p>PawMatch: a student project. Demo data only.</p></footer>
+  <script src="app.js"></script>
+  <script src="pets.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+.env
+secrets/
+backend/data/
+backend/.venv/
+__pycache__/
+backend/uploads/
