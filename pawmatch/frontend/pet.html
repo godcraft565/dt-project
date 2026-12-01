@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pet details | PawMatch</title>
+  <link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="logo" href="index.html" aria-label="PawMatch home">🐾 PawMatch</a>
+    <nav aria-label="Main navigation"><ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="pets.html">Browse pets</a></li>
+      <li><a href="profile.html">My profile</a></li>
+      <li><a href="login.html">Sign in</a></li>
+    </ul></nav>
+  </header>
+  <main id="main">
+    <p><a href="pets.html">← Back to browse</a></p>
+    <p id="status" role="status" class="status">Loading…</p>
+    <article id="pet" hidden>
+      <h1 id="pet-name"></h1>
+      <p id="pet-summary" class="note"></p>
+      <p id="pet-desc"></p>
+      <h2>Care needs</h2>
+      <dl class="facts" id="care"></dl>
+      <section class="match-box" aria-labelledby="match-title">
+        <h2 id="match-title">Illustrative lifestyle match</h2>
+        <div id="match-body"></div>
+      </section>
+      <section class="match-box" id="apply-box" hidden aria-labelledby="apply-title">
+        <h2 id="apply-title">Apply for this pet</h2>
+        <form class="form" id="apply-form">
+          <label for="apply-message">Tell the shelter about you and your home (10 to 1000 characters)</label>
+          <textarea id="apply-message" required minlength="10" maxlength="1000" rows="5"></textarea>
+          <button class="button primary" type="submit">Submit application</button>
+          <p id="apply-status" class="status" role="status" aria-live="polite"></p>
+        </form>
+        <p class="disclaimer">The shelter makes the final decision. Your match score is not used to approve or reject applications.</p>
+      </section>
+    </article>
+  </main>
+  <footer class="site-footer"><p>PawMatch: a student project. Demo data only.</p></footer>
+  <script src="app.js"></script>
+  <script src="pet.js"></script>
+</body>
+</html>
